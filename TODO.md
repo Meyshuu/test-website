@@ -1,22 +1,11 @@
-# TODO List for Task: Remove Register Feature, Fix Review Error, Adjust Banner Text
+# TODO List for Task: Update Games Data with Real-World Information
 
-## Step 1: Remove Register Feature from Server.js ✅
-- Remove the `/api/register` endpoint from server.js.
+## Step 1: Update gamesData array in server.js with accurate developer, release date, genre, platform, price, and system requirements for all 30 games
+- Research and verify real-world data for each game.
+- Ensure data matches actual game details (e.g., correct developers, release dates, genres, platforms, prices in IDR, detailed sysReq).
 
-## Step 2: Remove Register Page from index.html ✅
-- Remove the register div and form from public/index.html.
+## Step 2: Verify server.js loads without errors after updates
+- Run the server and check for any syntax or runtime errors.
 
-## Step 3: Remove Register Link from Navigation ✅
-- No register link in navigation; already removed.
-
-## Step 4: Remove Register Function from Script ✅
-- Remove the handleRegister function from the script in public/index.html.
-
-## Step 5: Fix Review Error - Add sortReviews Function ✅
-- Add the sortReviews function to the script in public/index.html.
-
-## Step 6: Fix Review Error - Add displayReviews Function ✅
-- Add the displayReviews function to the script in public/index.html.
-
-## Step 7: Adjust Banner Text to Vertical Stack ✅
-- Modify the banner slides in public/index.html to stack text vertically (top-bottom) instead of side-by-side.
+## Step 3: Test API endpoint /api/games to ensure updated data is returned correctly
+- Make a request to /api/games and confirm the data structure and values.
